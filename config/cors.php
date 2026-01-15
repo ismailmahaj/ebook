@@ -20,22 +20,11 @@ return [
     'allowed_methods' => ['*'],
 
     'allowed_origins' => [
-        'http://localhost:5173',
-        'http://localhost:3000',
-        'http://127.0.0.1:5173',
-        'http://127.0.0.1:3000',
-        'exp://localhost:8081',
-        'exp://127.0.0.1:8081',
-        env('FRONTEND_URL', 'http://localhost:5173'),
+        'https://ebook.ismservices.be',
+        'https://www.ebook.ismservices.be',
+        env('FRONTEND_URL', 'https://ebook.ismservices.be'),
     ],
     
-    // Pour les appareils mobiles, autoriser toutes les origines en développement
-    'allowed_origins_patterns' => [
-        'http://192.168.*',
-        'http://10.*',
-        'http://172.*',
-    ],
-
     'allowed_origins_patterns' => [],
 
     'allowed_headers' => ['*'],
